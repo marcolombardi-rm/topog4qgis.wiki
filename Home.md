@@ -62,6 +62,7 @@ Nella finestra che apparira' con un clic sull'icona "+" sara' possibile definire
 
 `+proj=cass +lon_0=12.452135 +lat_0=41.924405 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs` 
 
-Diamo un nome al SR creato e poi clicchiamo su "Ok"; da questo momento possiamo riproiettare i layer creati dal plugin **topog4qgis**. 
+Diamo un nome al SR creato e poi clicchiamo su "OK". 
+Da questo momento possiamo riproiettare i layer creati dal plugin **topog4qgis**. 
 
 [![screen-definizione-sr.jpg](https://i.postimg.cc/3wCCLjCf/screen-definizione-sr.jpg)](https://postimg.cc/xk8z8zZL)
