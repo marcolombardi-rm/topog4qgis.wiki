@@ -12,12 +12,10 @@ in questo wiki troverai alcune indicazioni per il corretto utilizzo del plugin c
 
 Questo plugin nasce da un'idea di Giuliano Curti e permette all'utente di elaborare libretti in formato PreGeo per la visualizzazione su QGIS. I libretti attualmente gestiti sono del tipo GPS o del tipo celerimetrico, i rilievi misti GPS-celerimetrici non vengono al momento elaborati correttamente.
 
-Il plugin e' stato ripreso nella sua totalita' e oltre ad essere stato aggiornato per funzionare con QGIS 3 ha visto l'aggiunta di alcune funzioni rispetto alla versione pubblicata nel 2013 da Giuliano Curti (es.stampa delle distanze tra i PF e verifica dei loro baricentri geometrici, calcolati dalle coordinate desunte dalla TAF e dal libretto).
+Il plugin e' stato ripreso nella sua totalita' e oltre ad essere stato aggiornato per funzionare con QGIS 3 ha visto l'aggiunta di alcune funzioni rispetto alla versione pubblicata nel 2013 da Giuliano Curti (es.stampa delle distanze tra i PF e verifica dei loro baricentri geometrici, calcolati dalle coordinate desunte dalla TAF e dalle coordinate collimate).
 
 Questo [file](https://www.dropbox.com/s/n7nxg4fdnooqorl/topog4qgis-oldtechdocumentation.pdf?dl=0) contiene la documentazione tecnica originale e descrive la procedura utilizzata per la collimazione sui PF del rilievo.
-
 ***
-
 ## 2. Installazione del plugin
 
 Il consiglio e' quello di installare il plugin dal repository ufficiale di QGIS dove troverete la versione stabile del lavoro fin'ora svolto. Trattandosi di un plugin sperimentale questi vanno abilitati alla voce "Impostazioni" cliccando su "Mostra anche i plugin sperimentali". 
@@ -29,8 +27,6 @@ Fatta quest'operazione potete ricercare il plugin alla voce "Tutti".
 [![screen-installa.jpg](https://i.postimg.cc/9Qh96Hpn/screen-installa.jpg)](https://postimg.cc/RNgqt827)
 
 A questo punto non vi resta che cliccare su "Installa plugin" e alla fine del processo troverete disponibile il plugin nel menu "Plugins".
-
-
 ***
 ## 3. Breve guida all'utilizzo
 
@@ -50,6 +46,10 @@ Il processo di rototraslazione si conclude con la creazione del layer "Rilievo_v
 
 [![screen-log-elaborazione.jpg](https://i.postimg.cc/YCtpy1VF/screen-log-elaborazione.jpg)](https://postimg.cc/TpHMKWT2)
 
-Una volta elaborato il rilievo dal menu "Calcoli" e' possibile verificare 
+Una volta elaborato il rilievo dal menu "Calcoli" e' possibile verificare la bonta' delle operazioni di rototraslazione. Possiamo calcolare e visualizzare l'errore con il metodo dei minimi quadrati sulla collimazione dei PF; possiamo calcolare e visualizzare le distanze tra PF calcolate dalle coordinate desunte dalla TAF e dalle coordinate collimate; possiamo calcolare e visualizzare le coordinate dei baricentri geometrici calcolati dalle coordinate desunte dalla TAF e dalle coordinate collimate e verificarne i residui "delta X" e "delta Y".
  
 [![screen-distanze.jpg](https://i.postimg.cc/XYYMrnBt/screen-distanze.jpg)](https://postimg.cc/WhCYKLn7)
+
+Il menu "Funzioni" offre la possibilita' di interrogare alcuni 
+
+[![screen-funzioni.jpg](https://i.postimg.cc/8CGRW7Xw/screen-funzioni.jpg)](https://postimg.cc/9DxwHQhq)
