@@ -40,5 +40,7 @@ Una volta caricata la cartografia di base possiamo lanciare **topog4qgis** dal m
 
 [![screen-avvio.jpg](https://i.postimg.cc/Zqz7nqSF/screen-avvio.jpg)](https://postimg.cc/K1Qrsx4R)
 
-Iniziamo cliccando su "Nuovo" nel menu "File", si abiliteranno le voci "Importa Libretto" e "Importa EdM". Quest'ultima e' utile se vogliamo verificare l'EdM digitale rilasciato dall'AdE; infatti importando un file *.emp vedremo come risultato dell'elaborazione la creazione di tre layers denominati "EdM_contorni" "EdM_vertici" e "EdM_pf". A questo punto e' fondamentale impostare il corretto SR CASSINI-SOLDNER a tutti e tre i layers. Questa operazione e' possibile eseguirla dal menu "Layer" cliccando su "Imposta SR del/i layer". Nell'ultimo paragrafo vedremo come definire un SR CASSINI-SOLDNER.
+Cliccando su "Nuovo" nel menu "File", si abiliteranno le voci "Importa Libretto" e "Importa EdM". 
+
+Quest'ultima e' utile se vogliamo verificare l'EdM digitale rilasciato dall'AdE; infatti importando un file *.emp vedremo come risultato dell'elaborazione la creazione di tre layers denominati "EdM_contorni" "EdM_vertici" e "EdM_pf". A questo punto e' fondamentale impostare il corretto SR CASSINI-SOLDNER a tutti e tre i layers. Questa operazione e' possibile eseguirla dal menu "Layer" cliccando su "Imposta SR del/i layer". Nell'ultimo paragrafo vedremo come definire un SR CASSINI-SOLDNER.
  
