@@ -50,6 +50,6 @@ Una volta elaborato il rilievo dal menu "Calcoli" e' possibile verificare la bon
  
 [![screen-distanze.jpg](https://i.postimg.cc/XYYMrnBt/screen-distanze.jpg)](https://postimg.cc/WhCYKLn7)
 
-Il menu "Funzioni" offre la possibilita' di interrogare alcuni 
+Il menu "Funzioni" offre invece la possibilita' di interrogare il libretto originale e quello collimato sui PF.
 
 [![screen-funzioni.jpg](https://i.postimg.cc/8CGRW7Xw/screen-funzioni.jpg)](https://postimg.cc/9DxwHQhq)
