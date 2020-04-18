@@ -2,13 +2,13 @@
 
 in questo wiki troverai alcune indicazione per il corretto utilizzo del plugin che e' solamente a scopo puramente didattico e non sostituisce in alcun modo le procedure ufficiali previste dall'AdE.
 
-0. A cosa serve il plugin **topog4qgis**
-1. Installazione del plugin
-2. Breve guida all'utilizzo
-3. Definire correttamente il sistema di riferimento catastale
+1. A cosa serve il plugin **topog4qgis**
+2. Installazione del plugin
+3. Breve guida all'utilizzo
+4. Definire correttamente il sistema di riferimento catastale
 
 ***
-## 0. A cosa serve il plugin **topog4qgis**
+## 1. A cosa serve il plugin **topog4qgis**
 
 Questo plugin nasce da un'idea di Giuliano Curti e permette all'utente di elaborare libretti in formato PreGeo per la visualizzazione su QGIS. I libretti attualmente gestiti sono del tipo GPS o del tipo celerimetrico, i rilievi misti GPS-celerimetrici non vengono al momento elaborati correttamente.
 
@@ -18,7 +18,7 @@ Questo [file](https://www.dropbox.com/s/n7nxg4fdnooqorl/topog4qgis-oldtechdocume
 
 ***
 
-## 1. Installazione del plugin
+## 2. Installazione del plugin
 
 Il consiglio e' quello di installare il plugin dal repository ufficiale di QGIS dove troverete la versione stabile del lavoro fin'ora svolto. Trattandosi di un plugin sperimentale questi vanno abilitati alla voce "Impostazioni" cliccando su "Mostra anche i plugin sperimentali". 
 
@@ -32,7 +32,7 @@ A questo punto non vi resta che cliccare su "Installa plugin" e alla fine del pr
 
 
 ***
-## 2. Breve guida all'utilizzo
+## 3. Breve guida all'utilizzo
 
 Il mio consiglio, almeno per chi ha poca confidenza con QGIS, e' quello di scaricare questo [file](https://www.dropbox.com/s/vd7gj5mhnocfeaz/catasto-osm-google_qfield.qgs?dl=0) che contiene la sovrapposizione dei layers WMS "Mappe" "Particelle" "Vestizioni" e "Fabbricati" messi a disposizione dall'AdE con SR EPSG:4258(ETRS89) su foto aeree messe a disposizione da Google Satellite con SR EPSG:3857(WGS84/Pseudo-Mercator). Tutto riproiettato su SR EPSG:4326(WGS84) per una piu' semplice consultazione con il formato di coordinate geografiche che siamo soliti utilizzare quotidianamente.
 
