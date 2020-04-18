@@ -4,7 +4,7 @@ in questo wiki troverai alcune indicazione per il corretto utilizzo del plug-in 
 
 1. Installazione del plugin
 2. Breve guida all'utilizzo
-3. Impostare correttamente il sistema di riferimento catastale
+3. Definire correttamente il sistema di riferimento catastale
 
 ***
 ## 1. Installazione del plugin
@@ -23,7 +23,7 @@ A questo punto non vi resta che cliccare su "Installa plugin" e alla fine del pr
 ***
 ## 2. Breve guida all'utilizzo
 
-Il mio consiglio, almeno per chi ha poca confidenza con QGIS, e' quello di scaricare questo [file](https://www.dropbox.com/s/vd7gj5mhnocfeaz/catasto-osm-google_qfield.qgs?dl=0) che contiene che la sovrapposizione dei layers WMS "Mappe" "Particelle" "Vestizioni" e "Fabbricati" messi a disposizione dall'AdE con SR EPSG:4258(ETRS89) su foto aeree messe a disposizione da Google Satellite con SR EPSG:3857(WGS84/Pseudo-Mercator). Tutto riproiettato su SR EPSG:4326(WGS84) per una piu' semplice consultazione con il formato di coordinate geografiche che siamo soliti utilizzare quotidianamente.
+Il mio consiglio, almeno per chi ha poca confidenza con QGIS, e' quello di scaricare questo [file](https://www.dropbox.com/s/vd7gj5mhnocfeaz/catasto-osm-google_qfield.qgs?dl=0) che contiene la sovrapposizione dei layers WMS "Mappe" "Particelle" "Vestizioni" e "Fabbricati" messi a disposizione dall'AdE con SR EPSG:4258(ETRS89) su foto aeree messe a disposizione da Google Satellite con SR EPSG:3857(WGS84/Pseudo-Mercator). Tutto riproiettato su SR EPSG:4326(WGS84) per una piu' semplice consultazione con il formato di coordinate geografiche che siamo soliti utilizzare quotidianamente.
 
 Una volta caricata la cartografia di base possiamo lanciare **topog4qgis** dal menu plugins. La finestra presenta il classico menu "File" seguito dai menus "Elaborazione" "Calcoli" "Funzioni" "Help".
 
@@ -31,5 +31,5 @@ Una volta caricata la cartografia di base possiamo lanciare **topog4qgis** dal m
 
 Iniziamo cliccando su "Nuovo" nel menu "File", si abiliteranno le voci "Importa Libretto" e "Importa EdM". 
 
-Quest'ultima e' utile se vogliamo verificare l'EdM digitale rilasciato dall'AdE; infatti importando un file *.emp vedremo come risultato dell'elaborazione la creazione di tre layers denominati "EdM_contorni" "EdM_vertici" e "EdM_pf". A questo punto e' fondamentale impostare il corretto SR CASSINI-SOLDNER a tutti e tre i layers. Questa operazione e' possibile eseguirla dal menu "Layer" cliccando su "Imposta SR del/i layer". Nel paragrafo vedremo come definire un SR CASSINI SOLDNER.
+Quest'ultima e' utile se vogliamo verificare l'EdM digitale rilasciato dall'AdE; infatti importando un file *.emp vedremo come risultato dell'elaborazione la creazione di tre layers denominati "EdM_contorni" "EdM_vertici" e "EdM_pf". A questo punto e' fondamentale impostare il corretto SR CASSINI-SOLDNER a tutti e tre i layers. Questa operazione e' possibile eseguirla dal menu "Layer" cliccando su "Imposta SR del/i layer". Nel paragrafo vedremo come definire un SR CASSINI-SOLDNER.
  
