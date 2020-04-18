@@ -43,4 +43,13 @@ Una volta caricata la cartografia di base possiamo lanciare **topog4qgis** dal m
 Cliccando su "Nuovo" nel menu "File", si abiliteranno le voci "Importa Libretto" e "Importa EdM". 
 
 Quest'ultima e' utile se vogliamo verificare la sovrapposizione dell'EdM digitale rilasciato dall'AdE su eventuali altri layers come ad esempio foto aeree; infatti importando un file *.emp vedremo come risultato dell'elaborazione la creazione di tre layers denominati "EdM_contorni" "EdM_vertici" e "EdM_pf". A questo punto e' fondamentale impostare il corretto SR CASSINI-SOLDNER a tutti e tre i layers. Questa operazione e' possibile eseguirla dal menu "Layer" cliccando su "Imposta SR del/i layer". Nell'ultimo paragrafo vedremo come definire un SR CASSINI-SOLDNER.
+
+Se invece vogliamo trattare un rilievo in formato PreGeo basterà cliccare "Importa Libretto" dal menu "File" e andando a selezionare il file *.dat desiderato questo verra' elaborato ma rimarra' non georeferito finche' non andremo ad importare i PF. Questi possono essere importati dal file TAF attraverso l'apposita voce "Importa PF da TAF" o possono essere desunti dall'EdM importandolo come descritto sopra. Una volta importati i PF possiamo georeferire il rilievo cliccando "Rototrasla su PF" presente nel menu "Elaborazione". Possiamo vedere gli esiti del calcolo aprendo la console Python dal menu Plugins prima di lanciare l'elaborazione. 
+
+Il processo di rototraslazione si conclude con la creazione del layer "Rilievo_vertici_collimati" e se presenti i contorni definiti con "riga 7" verra' anche creato il layer "Rilievo_contorni_collimati". A questo punto e' fondamentale impostare il corretto SR CASSINI-SOLDNER a tutti e i layers.
+
+[![screen-log-elaborazione.jpg](https://i.postimg.cc/YCtpy1VF/screen-log-elaborazione.jpg)](https://postimg.cc/TpHMKWT2)
+
+Una volta elaborato il rilievo dal menu "Calcoli" e' possibile verificare 
  
+[![screen-distanze.jpg](https://i.postimg.cc/XYYMrnBt/screen-distanze.jpg)](https://postimg.cc/WhCYKLn7)
