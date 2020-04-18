@@ -42,7 +42,7 @@ Quest'ultima e' utile se vogliamo verificare la sovrapposizione dell'EdM digital
 
 Se invece vogliamo trattare un rilievo in formato PreGeo basterà cliccare "Importa Libretto" dal menu "File" e andando a selezionare il file *.dat desiderato questo verra' elaborato ma rimarra' non georeferito finche' non andremo ad importare i PF. Questi possono essere importati dal file TAF attraverso l'apposita voce "Importa PF da TAF" o possono essere desunti dall'EdM importandolo come descritto sopra. Una volta importati i PF possiamo georeferire il rilievo cliccando "Rototrasla su PF" presente nel menu "Elaborazione". Possiamo vedere gli esiti del calcolo aprendo la console Python dal menu Plugins prima di lanciare l'elaborazione. 
 
-Il processo di rototraslazione si conclude con la creazione del layer "Rilievo_vertici_collimati" e se presenti i contorni definiti con "riga 7" verra' anche creato il layer "Rilievo_contorni_collimati". A questo punto e' fondamentale impostare il corretto SR CASSINI-SOLDNER a tutti e i layers.
+Il processo di rototraslazione si conclude con la creazione del layer "Rilievo_vertici_collimati" e se presenti i contorni definiti con "riga 7" verra' anche creato il layer "Rilievo_contorni_collimati". A questo punto e' fondamentale impostare il corretto SR CASSINI-SOLDNER a tutti i layers.
 
 [![screen-log-elaborazione.jpg](https://i.postimg.cc/YCtpy1VF/screen-log-elaborazione.jpg)](https://postimg.cc/TpHMKWT2)
 
