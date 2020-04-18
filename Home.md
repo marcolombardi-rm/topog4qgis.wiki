@@ -53,3 +53,13 @@ Una volta elaborato il rilievo dal menu "Calcoli" e' possibile verificare la bon
 Il menu "Funzioni" offre invece la possibilita' di interrogare il libretto originale e quello collimato sui PF.
 
 [![screen-funzioni.jpg](https://i.postimg.cc/8CGRW7Xw/screen-funzioni.jpg)](https://postimg.cc/9DxwHQhq)
+***
+## 4. Definire correttamente il sistema di riferimento catastale
+
+Per visualizzare correttamente i layer creati dal plugin **topog4qgis** e' necessario impostare il corretto SR CASSINI-SOLDNER riferito alla zona del libretto oggetto di trattazione. Gli SR CASSINI-SOLDNER non sono inclusi di default in QGIS ma possiamo definirli tramite l'apposita voce "Proiezioni Personalizzate" nel menu "Impostazioni".
+
+Nella finestra che apparira' con un clic sull'icona "+" sara' possibile definire con il formato proj4js le coordinate geografiche dell'origine locale 0,0 e l'ellissoide di riferimento.  
+
+[![screen-definizione-sr.jpg](https://i.postimg.cc/3wCCLjCf/screen-definizione-sr.jpg)](https://postimg.cc/xk8z8zZL)
+
+[![screen-coordinate.png](https://i.postimg.cc/ncnqS9wC/screen-coordinate.png)](https://postimg.cc/V5HSdvw8)
