@@ -1,1 +1,1 @@
-Testi di Marco LOMBARDI Architetto - [linkedin id](https://www.linkedin.com/in/marco-lombardi-8659aa151)
+Testi di [Marco LOMBARDI](https://www.linkedin.com/in/marco-lombardi-8659aa151)
