@@ -1,6 +1,6 @@
 # Benevenuto nel wiki dedicato a topog4qgis!
 
-in questo wiki troverai alcune indicazioni per il corretto utilizzo del plugin che e' solamente a scopo puramente didattico e non sostituisce in alcun modo le procedure ufficiali previste dall'AdE.
+in questo wiki troverai alcune indicazioni per il corretto utilizzo del plugin. Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sostituisce in alcun modo le procedure ufficiali previste dall'AdE.
 
 1. A cosa serve il plugin **topog4qgis**
 2. Installazione del plugin
@@ -12,7 +12,7 @@ in questo wiki troverai alcune indicazioni per il corretto utilizzo del plugin c
 
 Questo plugin nasce da un'idea di Giuliano Curti e permette all'utente di elaborare libretti in formato PreGeo per la visualizzazione su QGIS. I libretti attualmente gestiti sono del tipo GPS o del tipo celerimetrico, i rilievi misti GPS-celerimetrici non vengono al momento elaborati correttamente.
 
-Il plugin e' stato ripreso nella sua totalita' e oltre ad essere stato aggiornato per funzionare con QGIS 3 ha visto l'aggiunta di alcune funzioni rispetto alla versione pubblicata nel 2013 da Giuliano Curti (es.stampa delle distanze tra i PF e verifica dei loro baricentri geometrici, calcolati dalle coordinate desunte dalla TAF e dalle coordinate collimate).
+Il plugin e' stato ripreso nella sua totalita' da Marco Lombardi che oltre ad aver aggiornato il codice sorgente ha anche aggiunto alcune funzioni in piu' rispetto alla versione pubblicata nel 2013 da Giuliano Curti (es.stampa delle distanze tra i PF, rototraslazione baricentrica con verifica del baricentro calcolato dalle coordinate dei PF desunte dalla TAF e dalle coordinate dei PF misurate in campo).
 
 Questo [file](https://www.dropbox.com/s/n7nxg4fdnooqorl/topog4qgis-oldtechdocumentation.pdf?dl=0) contiene la documentazione tecnica originale e descrive la procedura utilizzata per la collimazione sui PF del rilievo.
 ***
