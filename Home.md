@@ -67,3 +67,7 @@ Diamo un nome al SR creato e poi clicchiamo su "OK".
 [![screen-definizione-sr.jpg](https://i.postimg.cc/3wCCLjCf/screen-definizione-sr.jpg)](https://postimg.cc/xk8z8zZL)
 
 Da questo momento possiamo riproiettare i layer creati dal plugin **topog4qgis** cliccando su "Imposta SR del/i layer" dal menu "Layer" scegliendo il SR creato. 
+
+[![screen-richiamo-sr.jpg](https://i.postimg.cc/TPF0KPt6/screen-richiamo-sr.jpg)](https://postimg.cc/DWQLD7Vj)
+
+[![screen-richiamo-sr2.jpg](https://i.postimg.cc/TYhP9qGf/screen-richiamo-sr2.jpg)](https://postimg.cc/HVDHWMVh)
