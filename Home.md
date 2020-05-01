@@ -10,7 +10,7 @@ in questo wiki troverai alcune indicazioni per il corretto utilizzo del plugin. 
 ***
 ## 1. A cosa serve il plugin **topog4qgis**
 
-Questo plugin nasce da un'idea di Giuliano Curti e permette all'utente di elaborare libretti in formato PreGeo per la visualizzazione su QGIS. I libretti attualmente gestiti sono del tipo GPS o del tipo celerimetrico, i rilievi misti GPS-celerimetrici non vengono al momento elaborati correttamente.
+Questo plugin nasce da un'idea di Giuliano Curti e permette all'utente di elaborare libretti in formato PreGeo per la visualizzazione su QGIS. Dalla versione 0.2 sono gestiti tutti i tipi di rilievo: celerimetrico, GPS e misto TPS-GPS.
 
 Il plugin e' stato ripreso nella sua totalita' da Marco Lombardi (marco.lombardi.rm@gmail.com) che oltre ad aver aggiornato il codice sorgente ha anche aggiunto alcune funzioni in piu' rispetto alla versione pubblicata nel 2013 da Giuliano Curti (es.stampa delle distanze tra i PF, rototraslazione baricentrica con verifica del baricentro calcolato dalle coordinate dei PF desunte dalla TAF e dalle coordinate dei PF misurati in campo, etc). Il plugin e' in continuo sviluppo ma trattandosi di un'attivita' su base volontaria i tempi per il rilascio di nuove versioni non sono stimabili. Rinnovo quindi l'invito a contattarmi pee chi fosse interessato a collaborare. 
 
