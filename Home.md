@@ -40,7 +40,7 @@ Cliccando su "Nuovo" nel menu "File", si abiliteranno le voci "Importa Libretto"
 
 Quest'ultima e' utile se vogliamo verificare la sovrapposizione dell'EdM digitale rilasciato dall'AdE su eventuali altri layers come ad esempio foto aeree; infatti importando un file *.emp vedremo come risultato dell'elaborazione la creazione di tre layers denominati "EdM_contorni" "EdM_vertici" e "EdM_pf". A questo punto e' fondamentale impostare il corretto SR CASSINI-SOLDNER a tutti e tre i layers. Questa operazione e' possibile eseguirla dal menu "Layer" cliccando su "Imposta SR del/i layer". Nell'ultimo paragrafo vedremo come definire un SR CASSINI-SOLDNER.
 
-Se invece vogliamo trattare un rilievo in formato PreGeo basterà cliccare "Importa Libretto" dal menu "File" e andando a selezionare il file *.dat desiderato questo verra' elaborato ma rimarra' non georeferito finche' non andremo ad importare i PF. **N.B.: Qualora il libretto sia di tipo GPS o misto TPS-GPS c'è la possibilità di proiettare il rilievo in EPSG:4326(WGS84) senza fare ricorso ai PF.**
+Se invece vogliamo trattare un rilievo in formato PreGeo basterà cliccare "Importa Libretto" dal menu "File" e andando a selezionare il file *.dat o *.pdf (dalla versione v0.2.1) desiderato questo verra' elaborato ma rimarra' non georeferito finche' non andremo ad importare i PF. **N.B.: Qualora il libretto sia di tipo GPS o misto TPS-GPS c'è la possibilità di proiettare il rilievo in EPSG:4326(WGS84) senza fare ricorso ai PF.**
 
 [![screen-wgs84.jpg](https://i.postimg.cc/MKNsjKVK/screen-wgs84.jpg)](https://postimg.cc/GHPPWRXZ)
 
