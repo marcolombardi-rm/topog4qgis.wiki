@@ -14,9 +14,9 @@ Questo plugin nasce da un'idea di Giuliano Curti e permette all'utente di elabor
 
 Il plugin e' stato ripreso nella sua totalita' da Marco Lombardi (marco.lombardi.rm@gmail.com) che oltre ad aver aggiornato il codice sorgente ha anche aggiunto alcune funzioni in piu' rispetto alla versione pubblicata nel 2013 da Giuliano Curti (es.stampa delle distanze tra i PF, rototraslazione baricentrica con verifica del baricentro calcolato dalle coordinate dei PF desunte dalla TAF e dalle coordinate dei PF misurati in campo, etc). Il plugin e' in continuo sviluppo ma trattandosi di un'attivita' su base volontaria i tempi per il rilascio di nuove versioni non sono stimabili. Rinnovo quindi l'invito a contattarmi pee chi fosse interessato a collaborare. 
 
-Questo [file](https://www.dropbox.com/s/n7nxg4fdnooqorl/topog4qgis-oldtechdocumentation.pdf?dl=0) contiene la documentazione tecnica originale e descrive la procedura utilizzata per la collimazione sui PF del rilievo.
+Questo [file](https://www.dropbox.com/s/n7nxg4fdnooqorl/topog4qgis-oldtechdocumentation.pdf?dl=0) contiene la documentazione tecnica originale e descrive la procedura utilizzata per la collimazione sui PF del rilievo. 
 
-Questo [link](http://y2u.be/uFphZPB_6Vw) e' relativo ad un breve video introduttivo. 
+Questo [link](http://y2u.be/uFphZPB_6Vw) e' relativo ad un breve video introduttivo pubblicato su YouTube. 
 ***
 ## 2. Installazione del plugin
 
