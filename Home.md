@@ -16,7 +16,7 @@ Il plugin e' stato ripreso nella sua totalita' da Marco Lombardi (marco.lombardi
 
 Questo [file](https://www.dropbox.com/s/n7nxg4fdnooqorl/topog4qgis-oldtechdocumentation.pdf?dl=0) contiene la documentazione tecnica originale e descrive la procedura utilizzata per la collimazione sui PF del rilievo. Segnalo anche lo sviluppo dell'[applicazione taf2csv](https://github.com/marcolombardi-rm/taf2csv), gratuita e liberamente scaricabile per la conversione del file TAF in file CSV. Utile in tutti quei casi dove abbiamo la necessita' di avere l'elenco dei PF e le loro coordinate in un formato gestibile anche dai software CAD e dai software topografici.
 
-Questo [link](http://y2u.be/uFphZPB_6Vw) e' invece relativo ad un breve video introduttivo pubblicato su YouTube sull'uso di topog4qgis. 
+Questo [link](http://y2u.be/uFphZPB_6Vw) e' invece relativo ad un breve video pubblicato su YouTube sull'uso di topog4qgis. 
 ***
 ## 2. Installazione del plugin
 
