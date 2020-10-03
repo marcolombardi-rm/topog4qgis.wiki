@@ -1,6 +1,6 @@
 # Benevenuto nel wiki dedicato a topog4qgis!
 
-in questo wiki troverai alcune indicazioni per il corretto utilizzo del plugin. Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sostituisce in alcun modo le procedure ufficiali previste dall'AdE.
+in questa breve guida su topog4qgis troverai alcune indicazioni per il corretto utilizzo del plugin. Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sostituisce in alcun modo le procedure ufficiali previste dall'AdE.
 
 1. A cosa serve il plugin **topog4qgis**
 2. Installazione del plugin
