@@ -12,7 +12,7 @@ in questa breve guida su topog4qgis troverai alcune indicazioni per il corretto 
 
 Questo plugin nasce da un'idea di Giuliano Curti e permette all'utente di elaborare libretti in formato PreGeo (.dat e .pdf) per la visualizzazione su QGIS. Dalla versione 0.2 sono gestiti tutti i tipi di rilievo: celerimetrico, GPS e misto TPS-GPS.
 
-Il plugin e' stato ripreso nella sua totalita' da Marco Lombardi (marco.lombardi.rm@gmail.com) che oltre ad aver aggiornato il codice sorgente ha anche aggiunto alcune funzioni in piu' rispetto alla versione pubblicata nel 2013 da Giuliano Curti (es.stampa delle distanze tra i PF, rototraslazione baricentrica con verifica del baricentro calcolato dalle coordinate dei PF desunte dalla TAF e dalle coordinate dei PF misurati in campo, etc). Il plugin e' in continuo sviluppo ma trattandosi di un'attivita' su base volontaria i tempi per il rilascio di nuove versioni non sono stimabili. Rinnovo quindi l'invito a contattarmi pee chi fosse interessato a collaborare. 
+Il plugin e' stato ripreso nella sua totalita' da Marco Lombardi (marco.lombardi.rm@gmail.com) che oltre ad aver aggiornato il codice sorgente ha anche aggiunto alcune funzioni in piu' rispetto alla versione pubblicata nel 2013 da Giuliano Curti (es.stampa delle distanze tra i PF, rototraslazione ai minimi quadrati con coordinate dei PF/PSR desunte dalla TAF o da file CSV e dalle coordinate dei PF misurati in campo, etc). Il plugin e' in continuo sviluppo ma trattandosi di un'attivita' su base volontaria i tempi per il rilascio di nuove versioni non sono stimabili. Rinnovo quindi l'invito a contattarmi per chi fosse interessato a collaborare. 
 
 Questo [file](https://www.dropbox.com/s/n7nxg4fdnooqorl/topog4qgis-oldtechdocumentation.pdf?dl=0) contiene la documentazione tecnica originale e descrive la procedura utilizzata per la collimazione sui PF del rilievo. Segnalo anche lo sviluppo dell'[applicazione taf2csv](https://github.com/marcolombardi-rm/taf2csv), gratuita e liberamente scaricabile per la conversione del file TAF in file CSV. Utile in tutti quei casi dove abbiamo la necessita' di avere l'elenco dei PF e le loro coordinate in un formato gestibile anche dai software CAD e dai software topografici.
 
@@ -38,27 +38,30 @@ Una volta caricata la cartografia di base possiamo lanciare **topog4qgis** dal m
 
 [![screen-avvio.jpg](https://i.postimg.cc/Zqz7nqSF/screen-avvio.jpg)](https://postimg.cc/K1Qrsx4R)
 
-Cliccando su "Nuovo" nel menu "File", si abilitera la voce "Importa Libretto" e "Importa EdM" sotto la voce di menu "Funzioni". 
+Cliccando su "Nuovo" nel menu "File", si abiliteranno le voci "Importa Libretto (.dat e .pdf)" e "Importa Rilievo (.csv), una volta elaborato il rilievo si attiveranno, sempre nel menu "File", le voci "Importa PF da TAF (.taf)" e "Importa PF/PSR da (.csv)" e la voce "Importa EdM" nel menu "Funzioni"  
 
 Quest'ultima e' utile se vogliamo verificare la sovrapposizione dell'EdM digitale rilasciato dall'AdE su eventuali altri layers come ad esempio foto aeree; infatti importando un file *.emp vedremo come risultato dell'elaborazione la creazione di tre layers denominati "EdM_contorni" "EdM_vertici" e "EdM_pf". A questo punto e' fondamentale impostare il corretto SR CASSINI-SOLDNER a tutti e tre i layers. Questa operazione e' possibile eseguirla dal menu "Layer" cliccando su "Imposta SR del/i layer". Nell'ultimo paragrafo vedremo come definire un SR CASSINI-SOLDNER.
 
-Se invece vogliamo trattare un rilievo in formato PreGeo basterà cliccare "Importa Libretto" dal menu "File" e andando a selezionare il file *.dat o *.pdf (dalla versione v0.2.1) desiderato questo verra' elaborato ma rimarra' non georeferito finche' non andremo ad importare i PF. **N.B.: Qualora il libretto sia di tipo GPS o misto TPS-GPS c'è la possibilità di proiettare il rilievo in EPSG:4326(WGS84) senza fare ricorso ai PF.**
+Se invece vogliamo trattare un rilievo in formato PreGeo basterà cliccare "Importa Libretto (.dat e .pdf)" dal menu "File" e andando a selezionare il file *.dat o *.pdf (dalla versione v0.2.1) desiderato questo verra' elaborato ma rimarra' non georeferito finche' non andremo ad importare i PF o i PSR. **N.B.: Qualora il libretto sia di tipo GPS o misto TPS-GPS c'è la possibilità di proiettare il rilievo in EPSG:4326(WGS84) senza fare ricorso ai PF o ai PSR.**
 
 [![screen-wgs84.jpg](https://i.postimg.cc/MKNsjKVK/screen-wgs84.jpg)](https://postimg.cc/GHPPWRXZ)
 
-I PF possono essere importati dal file TAF attraverso l'apposita voce "Importa PF da TAF" del menu "File" o possono essere desunti dall'EdM importandolo come descritto sopra. Una volta importati i PF possiamo scegliere di georeferire il rilievo su di essi cliccando "Rototrasla su PF" presente nel menu "Elaborazione". Possiamo anche importarli e lasciarli come elementi di confronto tra quanto da noi rilevato e proiettato in EPSG:4326(WGS84) e quanto contenuto nel file TAF. 
+I PF/PSR possono essere importati dal file TAF attraverso le apposite voci "Importa PF da TAF (.taf)" o "Importa PF/PSR da (.csv)" del menu "File"  Una volta importati possiamo georeferire il rilievo su PF/PSR cliccando "Rototrasla su PF/PSR" presente nel menu "Elaborazione". Possiamo anche importarli e lasciarli come elementi di confronto tra quanto da noi rilevato ed eventualmente proiettato in EPSG:4326(WGS84) e quanto contenuto nel file TAF (.taf) o (.csv). 
 
 Abbiamo la possibilità di vedere tutti gli esiti della collimazione sui PF aprendo la console Python dal menu Plugins prima di lanciare l'elaborazione. Il processo di rototraslazione si conclude con la creazione del layer "Rilievo_vertici_collimati" e se presenti i contorni definiti con "riga 7" verra' anche creato il layer "Rilievo_contorni_collimati". A questo punto e' fondamentale impostare il corretto SR CASSINI-SOLDNER a tutti i layers contenenti coordinate di tipo catastali.
 
 [![screen-log-elaborazione.jpg](https://i.postimg.cc/YCtpy1VF/screen-log-elaborazione.jpg)](https://postimg.cc/TpHMKWT2)
 
-Una volta elaborato il rilievo dal menu "Calcoli" e' possibile verificare la bonta' delle operazioni di rototraslazione. Possiamo calcolare e visualizzare l'errore con il metodo dei minimi quadrati sulla collimazione dei PF; possiamo calcolare e visualizzare le distanze tra PF calcolate dalle coordinate desunte dalla TAF e dalle coordinate collimate; possiamo calcolare e visualizzare le coordinate dei baricentri geometrici calcolati dalle coordinate desunte dalla TAF e dalle coordinate collimate e verificarne i residui "delta X" e "delta Y".
+Una volta elaborato il rilievo dal menu "Calcoli" e' possibile verificare la bonta' delle operazioni di rototraslazione stampando a video i 4 parametri (dx,dy,rotazione,scala) calcolati dal plugin con anche gli eventuali scarti/residui se presenti.
  
 [![screen-distanze.jpg](https://i.postimg.cc/XYYMrnBt/screen-distanze.jpg)](https://postimg.cc/WhCYKLn7)
 
 Il menu "Funzioni" offre invece la possibilita' di interrogare il libretto originale e quello collimato sui PF.
 
 [![screen-funzioni.jpg](https://i.postimg.cc/8CGRW7Xw/screen-funzioni.jpg)](https://postimg.cc/9DxwHQhq)
+
+NOTA: lo schema per i file CSV accettato dal plugin e' il seguente `nome,x,y,z,note`
+
 ***
 ## 4. Definire correttamente il sistema di riferimento catastale
 
