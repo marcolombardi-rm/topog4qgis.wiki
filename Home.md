@@ -60,7 +60,7 @@ Il menu "Funzioni" offre invece la possibilita' di interrogare il libretto origi
 
 [![screen-funzioni.jpg](https://i.postimg.cc/8CGRW7Xw/screen-funzioni.jpg)](https://postimg.cc/9DxwHQhq)
 
-**NOTA: lo schema CSV accettato dal plugin e' il seguente `nome,x,y,z,note`**
+**NOTA: lo schema CSV accettato dal plugin e' il seguente `nome;x;y;z;note`**
 
 ***
 ## 4. Definire correttamente il sistema di riferimento catastale
