@@ -67,7 +67,9 @@ Il menu "Funzioni" offre invece la possibilita' di interrogare il libretto origi
 
 Per visualizzare correttamente i layer creati dal plugin **topog4qgis** e' necessario impostare il corretto SR CASSINI-SOLDNER riferito alla zona del libretto oggetto di trattazione. Gli SR CASSINI-SOLDNER non sono inclusi di default in QGIS ma possiamo definirli tramite l'apposita voce "Proiezioni Personalizzate" nel menu "Impostazioni".
 
-Nella finestra che apparira' sara' possibile definire con il formato proj4js le coordinate geografiche (in gradi decimali dd.dddddd) dell'origine locale 0,0 catastale e l'ellissoide di riferimento (WGS84). Nel caso in cui l'origine sia Roma Monte Mario la stringa da inserire nei "Parametri" sara' la seguente:
+Nella finestra che apparira' sara' possibile definire con il formato proj4js le coordinate geografiche (in gradi decimali dd.dddddd) dell'origine locale 0,0 catastale e l'ellissoide di riferimento (WGS84). Questo [file](https://www.dropbox.com/s/zm5mbfyguycn440/projs.txt?dl=0) contiene alcune origini locali della provincia di Roma in formato proj4js. 
+
+Nel caso in cui l'origine sia Roma Monte Mario la stringa da inserire nei "Parametri" sara' la seguente:
 
 `+proj=cass +lon_0=12.452135 +lat_0=41.924405 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs` 
 
