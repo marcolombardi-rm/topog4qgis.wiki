@@ -91,18 +91,20 @@ Dalla versione 0.3.6 viene introdotto uno stumento utile per lo studio prelimina
 
 [![screen-pf-importa-TAF-menu.jpg](https://i.postimg.cc/5NTgk31F/screen-pf-importa-TAF-menu.jpg)](https://postimg.cc/hf8VXVXS)
 
-Una volta scelto l'archivio provinciale presente sul nostro PC, una finestra ci mostrerà l'elenco dei comuni presenti al suo interno. Una volta scelto il comune da importare in QGIS  basterà cliccare su "Crea layer con il Comune selezionato" per avere un layer di punti dove ogni PF completo di monografia sarà individuato graficamente con un triangolo verde. Possiamo chiedere a topog4qgis di creare un layer contenente solamente i PF privi di monografia e questi verranno graficamente individuati con un triangolo rosso.
+Una volta scelto l'archivio provinciale, in formato TAF, presente sul nostro PC, una finestra ci mostrerà l'elenco dei comuni presenti al suo interno. Scelto il comune da importare in QGIS basterà cliccare su "Crea layer con il Comune selezionato" per avere un layer di punti dove ogni PF completo di monografia sarà individuato graficamente con un triangolo verde. 
+
+Possiamo inoltre indicare a topog4qgis di creare un layer contenente solamente i PF privi di monografia e questi verranno graficamente individuati con un triangolo rosso e con gli "Strumenti di Geometria" disponibili in QGIS possiamo a questo collegare i punti con il metodo di Delaunay così da avere l'evidenza dei PF c.d. "di primo perimetro" (definizione contenuta nella già citata Circolare n.2/1988) rispetto alla nostra area oggetto di rilievo.
 
 [![screen-pf-importa-TAF.jpg](https://i.postimg.cc/6pxRv1tz/screen-pf-importa-TAF.jpg)](https://postimg.cc/vcXcRh16)
 
 [![screen-pf-verifica.jpg](https://i.postimg.cc/zf0R4zWP/screen-pf-verifica.jpg)](https://postimg.cc/Ny2MHwd1)
 
-Con gli "Strumenti di Geometria" disponibili in QGIS possiamo a questo collegare i punti con il metodo di Delaunay così da avere l'evidenza dei PF di primo perimetro rispetto alla nostra area oggetto di rilievo. 
+E qualora fossimo già in possesso dell'estratto di mappa digitale (non sempre nella disponibilità del tecnico prima del rilievo) possiamo importarlo per avere l'evidenza dei PF senza monografia o con coordinate cartografiche diverse da quelle presenti nella TAF. 
 
-E qualora fossimo già in possesso dell'estratto di mappa digitale (non sempre nella disponibilità del tecnico prima del rilievo) potremo importarlo per avere l'evidenza dei PF senza monografia o con coordinate cartografiche diverse da quelle presenti nella TAF. Ricordo che il file .emp relativo all'estratto di mappa digitale può essere importato dal menu Funzioni e gli eventuali PF con coordinate cartografiche diverse da quelle presenti in TAF saranno rappresentati con un triangolo di viola. Questo tipo di verifica preliminare evitera il problema dello scarto automatico del libretto delle misure da parte del sistema per PF di primo perimetro fuori dal rilievo.
+Risulta utile ricordare che già dalle ultime versioni di topog4qgis il file relativo all'estratto di mappa digitale può essere importato dal menu Funzioni e gli eventuali PF con coordinate cartografiche diverse da quelle presenti in TAF verranno automaticamente rappresentati con un triangolo di colore viola. Questo tipo di verifica preliminare eviterà il problema dello scarto automatico del libretto delle misure da parte del sistema informatico in uso presso l'AdE - Territorio per "PF di primo perimetro fuori dal rilievo".
 
 [![screen-pf-fuoriperimetro.jpg](https://i.postimg.cc/pVgksCP5/screen-pf-fuoriperimetro.jpg)](https://postimg.cc/ThJrwrLT)
 
-Le immagini presenti in questo paragrafo sono relative ad un caso pratico, dove uno dei PF era privo di monografia e con coordinate cartografiche diverse da quelle conetenute nella TAF e quindi l'oggetto del rilievo risultava negativamente influenzato dal PF errato. 
+Le immagini presenti in questo paragrafo sono relativa ad un caso pratico, dove uno dei PF era privo di monografia e con coordinate cartografiche diverse da quelle contenute nella TAF e quindi l'oggetto del rilievo risultava negativamente influenzato dal PF errato. 
 
 L'analisi preliminare condotta con l'ausilio di questi strumenti ha permesso di rettificare la posizione del PF in maniera propedeutica alla trattazione automatica del libretto delle misure da parte del sistema.
