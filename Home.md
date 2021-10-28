@@ -21,7 +21,7 @@ Questo [link](http://y2u.be/uFphZPB_6Vw) e' invece relativo ad un breve video pu
 ***
 ## 2. Installazione del plugin
 
-Il consiglio e' quello di installare il plugin dal repository ufficiale di QGIS dove troverete la versione stabile del lavoro fin'ora svolto. Trattandosi di un plugin sperimentale questi vanno abilitati alla voce "Impostazioni" cliccando su "Mostra anche i plugin sperimentali". 
+Il consiglio e' quello di installare il plugin dal [repository ufficiale di QGIS](https://plugins.qgis.org/plugins/topog4qgis/) dove troverete la versione stabile del lavoro fin'ora svolto. Trattandosi di un plugin sperimentale questi vanno abilitati alla voce "Impostazioni" cliccando su "Mostra anche i plugin sperimentali". 
 
 [![screen-sperimentale.jpg](https://i.postimg.cc/prNFBw1x/screen-sperimentale.jpg)](https://postimg.cc/1nHXmjQY)
 
