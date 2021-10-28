@@ -1,1 +1,1 @@
-Testi di [Marco LOMBARDI](https://www.linkedin.com/in/marco-lombardi-8659aa151)
+[Marco LOMBARDI Architetto](http://www.linkedin.com/in/marco-lombardi-architetto-8659aa151/) - testo aggiornato il 28/10/2021
