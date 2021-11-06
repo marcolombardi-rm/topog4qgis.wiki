@@ -1,6 +1,10 @@
-# Benvenuto nel wiki dedicato a topog4qgis!
+# Benvenuto nel blog dedicato a topog4qgis!
 
-in questa breve guida su topog4qgis troverai alcune indicazioni per il corretto utilizzo del plugin. Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sostituisce in alcun modo le procedure ufficiali previste dall'AdE.
+topog4qgis e' un plugin utile all'elaborazione di libretti PreGeo (.dat e .pdf) e alla trattazione di liste di punti (.csv) su QGIS mediante opportuna rototraslazione ai minimi quadrati.
+
+In questo blog su topog4qgis troverai una breve guida con alcune indicazioni per il corretto utilizzo del plugin.
+
+Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sostituisce in alcun modo le procedure ufficiali previste dall'AdE.
 
 1. La storia di **topog4qgis**
 2. A cosa serve il plugin
