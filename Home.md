@@ -2,25 +2,41 @@
 
 in questa breve guida su topog4qgis troverai alcune indicazioni per il corretto utilizzo del plugin. Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sostituisce in alcun modo le procedure ufficiali previste dall'AdE.
 
-1. A cosa serve il plugin **topog4qgis**
-2. Installazione del plugin
-3. Breve guida all'utilizzo
-4. Definire correttamente il sistema di riferimento catastale
-5. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
-6. Indicazioni utili al download delle monografie 
+1. La storia di **topog4qgis**
+2. A cosa serve il plugin
+3. Installazione del plugin
+4. Breve guida all'utilizzo
+5. Definire correttamente il sistema di riferimento catastale
+6. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
+7. Indicazioni utili al download delle monografie 
 
 ***
-## 1. A cosa serve il plugin **topog4qgis**
+## 1. La storia di **topog4qgis**
 
-Questo plugin nasce da un'idea di Giuliano Curti e permette all'utente di elaborare libretti in formato PreGeo (.dat e .pdf) per la visualizzazione su QGIS. Dalla versione 0.2 sono gestiti tutti i tipi di rilievo: celerimetrico, GPS e misto TPS-GPS.
+"sarebbe utile poter elaborare i libretti PreGeo su di un GIS, così da poter valutare la bontà del rilievo eseguito dal Professionista, proiettandolo su foto aeree o basi cartografiche, al netto degli aggiustamenti introdotti in fase di redazione della proposta di aggiornamento cartografica": da questa frase scambiata nel gennaio 2020 tra l'allora responsabile del settore PreGeo dell'Ufficio Provinciale di Roma - Territorio, il Geometra Giovanni Camponeschi e l'[Architetto Marco Lombardi](https://www.linkedin.com/in/marco-lombardi-architetto-8659aa151), nasce l'idea di recuperare il plugin topog4qgis, pubblicato nel 2013 per QGIS (versioni 2.xx) con licenza FOSS dall'Architetto Giuliano Curti e da Giuseppe Patti.
 
-Il plugin e' stato ripreso nella sua totalita' da Marco Lombardi (marco.lombardi.rm@gmail.com) che oltre ad aver aggiornato il codice sorgente ha anche aggiunto alcune funzioni in piu' rispetto alla versione pubblicata nel 2013 da Giuliano Curti (es.stampa delle distanze tra i PF, rototraslazione ai minimi quadrati con coordinate dei PF/PSR desunte dalla TAF o da file CSV e dalle coordinate dei PF misurati in campo, etc). Il plugin e' in continuo sviluppo ma trattandosi di un'attivita' su base volontaria i tempi per il rilascio di nuove versioni non sono stimabili. Rinnovo quindi l'invito a contattarmi per chi fosse interessato a collaborare. 
+Il plugin e' stato ripreso nella sua totalita' da Marco Lombardi che oltre ad aver aggiornato il codice sorgente ha anche aggiunto alcune funzioni in piu' rispetto alla versione pubblicata nel 2013 da Giuliano Curti (es.stampa delle distanze tra i PF, rototraslazione ai minimi quadrati con coordinate dei PF/PSR desunte dalla TAF o da file CSV e dalle coordinate dei PF misurati in campo, etc). 
+
+Il plugin e' in continuo sviluppo ma trattandosi di un'attivita' su base volontaria i tempi per il rilascio di nuove versioni non sono stimabili. Rinnovo quindi l'invito, per chi fosse interessato a collaborare, di contattarmi via [mail](mailto:marco.lombardi.rm@gmail.com).
+
+***
+## 2. A cosa serve il plugin
+
+L'elaborazione di libretti PreGeo (.dat e .pdf) e' strettamente legata al formato dei dati forniti dall'Agenzia del Territorio, ora Agenzia delle Entrate, dello stato italiano, pertanto trova completa applicazione in Italia.
+
+Il plugin puo' elaborare rilievi celerimetrici, GNSS, misti TPS-GNSS; verificando i punti ribattuti e collegando, mediante opportune trasformazioni affini, le varie stazioni riducendo il rilievo ad un unico spazio vettoriale coerente. Vengono elaborati anche punti definiti con allineamenti e squadri (riga 4 e 5).
+
+Se presenti, sono estratti ed elaborati, anche contorni di unita' catastali (particelle, fabbricati, linee dividenti, ecc.) definite con riga 7.
+
+La trattazione di liste di punti (.csv), dalla versione 0.3.2, e' invece slegata dai formati PreGeo consentendo quindi all'utente di lavorare su un rilievo gia' elaborato da altri software.
+
+La lettura, nel corso del rilievo, di capisaldi noti (punti fiduciali) e la disponibilita' di un estratto di mappa digitale (.edm) o della tabella dei punti fiduciali (.taf o .csv) consente di georeferire mediante rototraslazione ai minimi quadrati il rilievo nello spazio assoluto ufficiale.
 
 Questo [file](https://www.dropbox.com/s/n7nxg4fdnooqorl/topog4qgis-oldtechdocumentation.pdf?dl=0) contiene la documentazione tecnica originale e descrive la procedura utilizzata per la collimazione sui PF del rilievo. Segnalo anche lo sviluppo dell'[applicazione taf2csv](https://github.com/marcolombardi-rm/taf2csv), gratuita e liberamente scaricabile per la conversione del file TAF in file CSV. Utile in tutti quei casi dove abbiamo la necessita' di avere l'elenco dei PF e le loro coordinate in un formato gestibile anche dai software CAD e dai software topografici.
 
 Questo [link](http://y2u.be/uFphZPB_6Vw) e' invece relativo ad un breve video pubblicato su YouTube sull'uso di topog4qgis. 
 ***
-## 2. Installazione del plugin
+## 3. Installazione del plugin
 
 Il consiglio e' quello di installare il plugin dal [repository ufficiale di QGIS](https://plugins.qgis.org/plugins/topog4qgis/) dove troverete la versione stabile del lavoro fin'ora svolto. Trattandosi di un plugin sperimentale questi vanno abilitati alla voce "Impostazioni" cliccando su "Mostra anche i plugin sperimentali". 
 
@@ -32,7 +48,7 @@ Fatta quest'operazione potete ricercare il plugin alla voce "Tutti".
 
 A questo punto non vi resta che cliccare su "Installa plugin" e alla fine del processo troverete disponibile il plugin nel menu "Plugins".
 ***
-## 3. Breve guida all'utilizzo
+## 4. Breve guida all'utilizzo
 
 Il mio consiglio, almeno per chi ha poca confidenza con QGIS, e' quello di scaricare questo [file](https://www.dropbox.com/s/vd7gj5mhnocfeaz/catasto-osm-google_qfield.qgs?dl=0) che contiene i layers WMS "Mappe" "Particelle" "Vestizioni" e "Fabbricati" messi a disposizione dall'AdE con SR EPSG:4258(ETRS89) sovrapposti su foto aeree di Google Satellite con SR EPSG:3857(WGS84/Pseudo-Mercator). Tutto riproiettato su SR EPSG:4326(WGS84) per una piu' semplice consultazione con il formato di coordinate geografiche che siamo soliti utilizzare quotidianamente.
 
@@ -65,7 +81,7 @@ Il menu "Funzioni" offre invece la possibilita' di interrogare il libretto origi
 **NOTA: lo schema CSV accettato dal plugin e' il seguente `nome;x;y;z;note`**
 
 ***
-## 4. Definire correttamente il sistema di riferimento catastale
+## 5. Definire correttamente il sistema di riferimento catastale
 
 Per visualizzare correttamente i layer creati dal plugin **topog4qgis** e' necessario impostare il corretto SR CASSINI-SOLDNER riferito alla zona del libretto oggetto di trattazione. Gli SR CASSINI-SOLDNER non sono inclusi di default in QGIS ma possiamo definirli tramite l'apposita voce "Proiezioni Personalizzate" nel menu "Impostazioni".
 
@@ -86,7 +102,7 @@ Da questo momento possiamo riproiettare i layer creati dal plugin **topog4qgis**
 [![screen-richiamo-sr2.jpg](https://i.postimg.cc/TYhP9qGf/screen-richiamo-sr2.jpg)](https://postimg.cc/HVDHWMVh)
 
 ***
-## 5. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
+## 6. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
 
 Dalla versione 0.3.6 viene introdotto uno stumento utile per lo studio preliminare dei Punti Fiduciali oggetto di rilievo ovvero viene introdotta la possibilità di importare su QGIS il file TAF direttamente dal menu File. 
 
@@ -111,7 +127,7 @@ Le immagini presenti in questo paragrafo sono relativa ad un caso pratico, dove 
 L'analisi preliminare condotta con l'ausilio di questi strumenti ha permesso di rettificare la posizione del PF in maniera propedeutica alla trattazione automatica del libretto delle misure da parte del sistema.
 
 ***
-## 6. Indicazioni utili al download delle monografie
+## 7. Indicazioni utili al download delle monografie
 
 Utilizzando la funzionalità "Suggerimenti Mappa HTML" possiamo indicare a QGIS un sito web dal quale fare il download della monografia del Punto Fiduciale selezionato. Il sito web va indicato attraverso uno script HTML da inserire nelle "Proprieta'" del layer TAF, alla voce "Visualizza".
 
