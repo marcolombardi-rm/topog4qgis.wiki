@@ -1,4 +1,4 @@
-# Benevenuto nel wiki dedicato a topog4qgis!
+# Benvenuto nel wiki dedicato a topog4qgis!
 
 in questa breve guida su topog4qgis troverai alcune indicazioni per il corretto utilizzo del plugin. Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sostituisce in alcun modo le procedure ufficiali previste dall'AdE.
 
@@ -7,6 +7,7 @@ in questa breve guida su topog4qgis troverai alcune indicazioni per il corretto 
 3. Breve guida all'utilizzo
 4. Definire correttamente il sistema di riferimento catastale
 5. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
+6. Indicazioni utili al download delle monografie 
 
 ***
 ## 1. A cosa serve il plugin **topog4qgis**
@@ -108,3 +109,14 @@ Risulta utile ricordare che già dalle ultime versioni di topog4qgis il file rel
 Le immagini presenti in questo paragrafo sono relativa ad un caso pratico, dove uno dei PF era privo di monografia e con coordinate cartografiche diverse da quelle contenute nella TAF e quindi l'oggetto del rilievo risultava negativamente influenzato dal PF errato. 
 
 L'analisi preliminare condotta con l'ausilio di questi strumenti ha permesso di rettificare la posizione del PF in maniera propedeutica alla trattazione automatica del libretto delle misure da parte del sistema.
+
+***
+## 6. Indicazioni utili al download delle monografie
+
+Utilizzando la funzionalità "Suggerimenti Mappa HTML" possiamo indicare a QGIS un sito web dal quale fare il download della monografia del Punto Fiduciale selezionato. Il sito web va indicato attraverso uno script HTML da inserire nelle "Proprieta'" del layer TAF, alla voce "Visualizza".
+
+Va poi attivata la funzionalità "Mostra Suggerimenti Mappa" e da questo punto in poi facendo click sul Punto Fiduciale si aprira' automaticamente un banner riassuntivo da dove sarà possibile scaricare, se disponibile, la monografia.
+
+[![screen-suggerimenti-mappa.jpg](https://i.postimg.cc/RCNG3YzK/screen-suggerimenti-mappa.jpg)](https://postimg.cc/XX69mQqY)
+
+Questo [file](https://www.dropbox.com/s/jkeucovomgqmye7/script-download-monografia.txt?dl=0) contiene uno script HTML funzionante.
