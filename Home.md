@@ -153,4 +153,4 @@ Per adesso e' tutto, ringrazio i tanti che contribuiscono al plugin inviando sug
 
 Voglio ricordare che plugin e’ gratuito, completamente opensource (codice diponibile su [GitHub](https://github.com/marcolombardi-rm/topog4qgis)) e in continuo sviluppo ma trattandosi di un’attivita’ su base volontaria i tempi per il rilascio di nuove versioni non sono stimabili. 
 
-Rinnovo quindi l’invito, per chi fosse interessato a collaborare, di contattarmi via (mail)[mailto:marco.lombardi.rm@gmail.com] e a condividere questo progetto con i potenziali soggetti interessati.
+Rinnovo quindi l’invito, per chi fosse interessato a collaborare, di contattarmi via [mail](mailto:marco.lombardi.rm@gmail.com) e a condividere questo progetto con i potenziali soggetti interessati.
