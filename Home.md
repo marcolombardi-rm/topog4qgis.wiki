@@ -15,6 +15,7 @@ Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sost
 5. Definire correttamente il sistema di riferimento catastale
 6. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
 7. Indicazioni utili al download delle monografie 
+8. Ringraziamenti
 
 ***
 ## 1. La storia di **topog4qgis**
@@ -144,3 +145,12 @@ Va poi attivata la funzionalità "Mostra Suggerimenti Mappa" e da questo punto i
 [![screen-suggerimenti-mappa.jpg](https://i.postimg.cc/RCNG3YzK/screen-suggerimenti-mappa.jpg)](https://postimg.cc/XX69mQqY)
 
 Questo [file](https://www.dropbox.com/s/jkeucovomgqmye7/script-download-monografia.txt?dl=0) contiene uno script HTML funzionante.
+
+***
+## 8. Ringraziamenti
+
+Per adesso e' tutto, ringrazio i tanti che contribuiscono al plugin inviando suggerimenti e messaggi di supporto. 
+
+Voglio ricordare che plugin e’ gratuito, completamente opensource (codice diponibile su [GitHub](https://github.com/marcolombardi-rm/topog4qgis)) e in continuo sviluppo ma trattandosi di un’attivita’ su base volontaria i tempi per il rilascio di nuove versioni non sono stimabili. 
+
+Rinnovo quindi l’invito, per chi fosse interessato a collaborare, di contattarmi via (mail)[mailto:marco.lombardi.rm@gmail.com] e a condividere questo progetto con i potenziali soggetti interessati.
