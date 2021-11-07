@@ -2,6 +2,8 @@
 
 topog4qgis e' un plugin utile all'elaborazione di libretti PreGeo (.dat e .pdf) e alla trattazione di liste di punti (.csv) su QGIS mediante opportuna rototraslazione ai minimi quadrati.
 
+[![screen-intro-blog.jpg](https://i.postimg.cc/3JDdnNCv/screen-intro-blog.jpg)](https://postimg.cc/N5Bs0gns)
+
 In questo blog su topog4qgis troverai una breve guida con alcune indicazioni per il corretto utilizzo del plugin.
 
 Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sostituisce in alcun modo le procedure ufficiali previste dall'AdE.
@@ -19,24 +21,24 @@ Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sost
 
 "sarebbe utile poter elaborare i libretti PreGeo su di un GIS, così da poter valutare la bontà del rilievo eseguito dal Professionista, proiettandolo su foto aeree o basi cartografiche, al netto degli aggiustamenti introdotti in fase di redazione della proposta di aggiornamento cartografica": da questa frase scambiata nel gennaio 2020 tra l'allora responsabile del settore PreGeo dell'Ufficio Provinciale di Roma - Territorio, il Geometra Giovanni Camponeschi e l'[Architetto Marco Lombardi](https://www.linkedin.com/in/marco-lombardi-architetto-8659aa151), nasce l'idea di recuperare il plugin topog4qgis, pubblicato nel 2013 per QGIS (versioni 2.xx) con licenza FOSS dall'Architetto Giuliano Curti e da Giuseppe Patti.
 
-Il plugin e' stato ripreso nella sua totalita' da Marco Lombardi che oltre ad aver aggiornato il codice sorgente ha anche aggiunto alcune funzioni in piu' rispetto alla versione pubblicata nel 2013 da Giuliano Curti (es.stampa delle distanze tra i PF, rototraslazione ai minimi quadrati con coordinate dei PF/PSR desunte dalla TAF o da file CSV e dalle coordinate dei PF misurati in campo, etc). 
+Il plugin e' stato ripreso nella sua totalita' da Marco Lombardi che oltre ad aver aggiornato il codice sorgente ha anche aggiunto alcune funzioni in piu' rispetto alla versione pubblicata nel 2013 da Giuliano Curti ([questo link](https://github.com/marcolombardi-rm/topog4qgis/blob/master/CHANGELOG.txt) contiene il registro completo delle modifiche). 
 
 Il plugin e' in continuo sviluppo ma trattandosi di un'attivita' su base volontaria i tempi per il rilascio di nuove versioni non sono stimabili. Rinnovo quindi l'invito, per chi fosse interessato a collaborare, di contattarmi via [mail](mailto:marco.lombardi.rm@gmail.com).
 
 ***
 ## 2. A cosa serve il plugin
 
-L'elaborazione di libretti PreGeo (.dat e .pdf) e' strettamente legata al formato dei dati forniti dall'Agenzia del Territorio, ora Agenzia delle Entrate, dello stato italiano, pertanto trova completa applicazione in Italia.
+L'elaborazione di libretti PreGeo (.dat e .pdf) e' strettamente legata al formato dei dati forniti dall'Agenzia del Territorio, ora Agenzia delle Entrate, pertanto trova completa applicazione in Italia.
 
 Il plugin puo' elaborare rilievi celerimetrici, GNSS, misti TPS-GNSS; verificando i punti ribattuti e collegando, mediante opportune trasformazioni affini, le varie stazioni riducendo il rilievo ad un unico spazio vettoriale coerente. Vengono elaborati anche punti definiti con allineamenti e squadri (riga 4 e 5).
 
 Se presenti, sono estratti ed elaborati, anche contorni di unita' catastali (particelle, fabbricati, linee dividenti, ecc.) definite con riga 7.
 
-La trattazione di liste di punti (.csv), dalla versione 0.3.2, e' invece slegata dai formati PreGeo consentendo quindi all'utente di lavorare su un rilievo gia' elaborato da altri software.
+La trattazione di liste di punti (.csv) è possibile a partire dalla versione 0.3.2 ed è slegata dai formati PreGeo, questo formato consente all'utente di lavorare su un rilievo gia' elaborato da altri software.
 
-La lettura, nel corso del rilievo, di capisaldi noti (punti fiduciali) e la disponibilita' di un estratto di mappa digitale (.edm) o della tabella dei punti fiduciali (.taf o .csv) consente di georeferire mediante rototraslazione ai minimi quadrati il rilievo nello spazio assoluto ufficiale.
+La collimazione, nel corso del rilievo, di capisaldi noti (punti fiduciali) e la disponibilita' di un estratto di mappa digitale (.edm) o della tabella dei Punti Fiduciali (.taf o .csv) consente di georeferire mediante rototraslazione ai minimi quadrati il rilievo nello spazio assoluto ufficiale.
 
-Questo [file](https://www.dropbox.com/s/n7nxg4fdnooqorl/topog4qgis-oldtechdocumentation.pdf?dl=0) contiene la documentazione tecnica originale e descrive la procedura utilizzata per la collimazione sui PF del rilievo. Segnalo anche lo sviluppo dell'[applicazione taf2csv](https://github.com/marcolombardi-rm/taf2csv), gratuita e liberamente scaricabile per la conversione del file TAF in file CSV. Utile in tutti quei casi dove abbiamo la necessita' di avere l'elenco dei PF e le loro coordinate in un formato gestibile anche dai software CAD e dai software topografici.
+Questo [file](https://www.dropbox.com/s/n7nxg4fdnooqorl/topog4qgis-oldtechdocumentation.pdf?dl=0) contiene la documentazione tecnica originale e descrive la procedura utilizzata per la collimazione sui PF del rilievo (valida fino alla versione 0.2). Segnalo anche lo sviluppo dell'[applicazione taf2csv](https://github.com/marcolombardi-rm/taf2csv), gratuita e liberamente scaricabile per la conversione del file TAF in file CSV. Utile in tutti quei casi dove abbiamo la necessita' di avere l'elenco dei PF e le loro coordinate in un formato gestibile anche dai software CAD e dai software topografici.
 
 Questo [link](http://y2u.be/uFphZPB_6Vw) e' invece relativo ad un breve video pubblicato su YouTube sull'uso di topog4qgis. 
 ***
@@ -78,11 +80,13 @@ Una volta elaborato il rilievo dal menu "Calcoli" e' possibile verificare la bon
  
 [![screen-distanze.jpg](https://i.postimg.cc/XYYMrnBt/screen-distanze.jpg)](https://postimg.cc/WhCYKLn7)
 
-Il menu "Funzioni" offre invece la possibilita' di interrogare il libretto originale e quello collimato sui PF.
+Il menu "Funzioni" offre, tra le varie opzioni, la possibilita' di interrogare il libretto originale e quello collimato sui PF.
 
 [![screen-funzioni.jpg](https://i.postimg.cc/8CGRW7Xw/screen-funzioni.jpg)](https://postimg.cc/9DxwHQhq)
 
-**NOTA: lo schema CSV accettato dal plugin e' il seguente `nome;x;y;z;note`**
+**NOTA: lo schema CSV accettato dal plugin e' il seguente `nome;x;y;z;note` con eventualmente una riga iniziale di intestazione.**
+
+Ogni rilievo elaborato e rototraslato può essere esportato in formato CSV attraverso la voce "Esporta (.csv)" presente nel menu "File". Lo schema CSV per l'esportazione è il seguente 'nome;x;y;z;note' con una riga di intestazione.
 
 ***
 ## 5. Definire correttamente il sistema di riferimento catastale
