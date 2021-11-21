@@ -1,6 +1,6 @@
 # Benvenuto nel blog dedicato a topog4qgis!
 
-topog4qgis e' un plugin utile all'elaborazione di libretti PreGeo (.dat e .pdf) e alla trattazione di liste di punti (.csv) su QGIS mediante opportuna rototraslazione ai minimi quadrati.
+topog4qgis e' un plugin utile all'elaborazione su QGIS di libretti PreGeo (.dat e .pdf) e alla trattazione di liste di punti (.csv) mediante opportuna rototraslazione ai minimi quadrati.
 
 [![screen-intro-blog.jpg](https://i.postimg.cc/3JDdnNCv/screen-intro-blog.jpg)](https://postimg.cc/N5Bs0gns)
 
