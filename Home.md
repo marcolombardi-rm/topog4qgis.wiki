@@ -13,6 +13,7 @@ Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sost
 3. Installazione del plugin
 4. Breve guida all'utilizzo
 5. Definire correttamente il sistema di riferimento catastale
+5bis. Stima delle origini catastali minori
 6. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
 7. Indicazioni utili al download delle monografie 
 8. Ringraziamenti e contatti
@@ -110,9 +111,11 @@ Da questo momento possiamo riproiettare i layer creati dal plugin **topog4qgis**
 
 [![screen-richiamo-sr2.jpg](https://i.postimg.cc/TYhP9qGf/screen-richiamo-sr2.jpg)](https://postimg.cc/HVDHWMVh)
 
-# Stima delle origini catastali minori
+# 5bis. Stima delle origini catastali minori
 
 Spesso mi viene chiesto dove rintracciare le coordinate geografiche del punto di emanazione di una determinata origine catastale. Il problema non sussiste per le 31 grandi origini catastali che troviamo pubblicate su molti testi e facilmente rintracciabili in rete, diverso invece il discorso quando dobbiamo individuare una delle 818 origini catastali minori.
+
+[[questo link](https://www.dropbox.com/s/qfbqn5os9hwrryy/1948-PAROLI-ORIGINI.pdf?dl=0) contiene l’elenco delle origini delle coordinate catastali pubblicate nel testo “TRIANGOLAZIONI TOPOGRAFICHE E DEL CATASTO” del Dott. Ing. Alfredo Paroli, Editore Ulrico Hoepli Milano, 1948]
 
 Personalmente procedo alla “stima” delle coordinate geografiche da utilizzare in QGIS per la definizione del sistema di riferimento (SR), per far questo per prima cosa reperisco le coordinate Cassini-Soldner di un trigonometrico catastale (meglio se derivato da un punto IGM) e attraverso le sue coordinate geografiche calcolo le coordinate geografiche del punto di origine catastale.
 
