@@ -13,10 +13,10 @@ Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sost
 3. Installazione del plugin
 4. Breve guida all'utilizzo
 5. Definire correttamente il sistema di riferimento catastale
-5bis. Stima delle origini catastali minori
-6. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
-7. Indicazioni utili al download delle monografie 
-8. Ringraziamenti e contatti
+6. Stima delle origini catastali minori
+7. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
+8. Indicazioni utili al download delle monografie 
+9. Ringraziamenti e contatti
 
 ***
 ## 1. La storia di **topog4qgis**
@@ -111,7 +111,7 @@ Da questo momento possiamo riproiettare i layer creati dal plugin **topog4qgis**
 
 [![screen-richiamo-sr2.jpg](https://i.postimg.cc/TYhP9qGf/screen-richiamo-sr2.jpg)](https://postimg.cc/HVDHWMVh)
 
-# 5bis. Stima delle origini catastali minori
+# 6. Stima delle origini catastali minori
 
 Spesso mi viene chiesto dove rintracciare le coordinate geografiche del punto di emanazione di una determinata origine catastale. Il problema non sussiste per le 31 grandi origini catastali che troviamo pubblicate su molti testi e facilmente rintracciabili in rete, diverso invece il discorso quando dobbiamo individuare una delle 818 origini catastali minori.
 
@@ -126,7 +126,7 @@ Il procedimento si divide in due macro fasi: la prima trasforma le coordinate ge
 Ho riportato il procedimento sopra esposto all'interno di un foglio di calcolo liberamente scaricabile a [questo link](https://docs.google.com/spreadsheets/d/1SzEL0iKDcnGQiLYKqsqSyd_UCS58icJCpVZmGf79Y0k/edit#gid=2083249295). Per qualsiasi commento o suggerimento contattatemi via [mail](mailto:marco.lombardi.rm@gmail.com).
 
 ***
-## 6. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
+## 7. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
 
 Dalla versione 0.3.6 viene introdotto uno stumento utile per lo studio preliminare dei Punti Fiduciali oggetto di rilievo ovvero viene introdotta la possibilità di importare su QGIS il file TAF direttamente dal menu File. 
 
@@ -151,7 +151,7 @@ Le immagini presenti in questo paragrafo sono relativa ad un caso pratico, dove 
 L'analisi preliminare condotta con l'ausilio di questi strumenti ha permesso di rettificare la posizione del PF in maniera propedeutica alla trattazione automatica del libretto delle misure da parte del sistema.
 
 ***
-## 7. Indicazioni utili al download delle monografie
+## 8. Indicazioni utili al download delle monografie
 
 Utilizzando la funzionalità "Suggerimenti Mappa HTML" possiamo indicare a QGIS un sito web dal quale fare il download della monografia del Punto Fiduciale selezionato. Il sito web va indicato attraverso uno script HTML da inserire nelle "Proprieta'" del layer TAF, alla voce "Visualizza".
 
@@ -162,7 +162,7 @@ Va poi attivata la funzionalità "Mostra Suggerimenti Mappa" e da questo punto i
 Questo [file](https://www.dropbox.com/s/jkeucovomgqmye7/script-download-monografia.txt?dl=0) contiene uno script HTML funzionante.
 
 ***
-## 8. Ringraziamenti e contatti
+## 9. Ringraziamenti e contatti
 
 Per adesso e' tutto, ringrazio i tanti che contribuiscono al plugin inviando suggerimenti e messaggi di supporto. 
 
