@@ -13,7 +13,7 @@ Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sost
 3. Installazione del plugin
 4. Breve guida all'utilizzo
 5. Definire correttamente il sistema di riferimento catastale
-6. Stima delle origini catastali minori
+6. Stima delle origini catastali locali
 7. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
 8. Indicazioni utili al download delle monografie 
 9. Ringraziamenti e contatti
@@ -111,17 +111,21 @@ Da questo momento possiamo riproiettare i layer creati dal plugin **topog4qgis**
 
 [![screen-richiamo-sr2.jpg](https://i.postimg.cc/TYhP9qGf/screen-richiamo-sr2.jpg)](https://postimg.cc/HVDHWMVh)
 
-# 6. Stima delle origini catastali minori
+# 6. Stima delle origini catastali locali
 
-Spesso mi viene chiesto dove rintracciare le coordinate geografiche del punto di emanazione di una determinata origine catastale. Il problema non sussiste per le 31 grandi origini catastali che troviamo pubblicate su molti testi e facilmente rintracciabili in rete, diverso invece il discorso quando dobbiamo individuare una delle 818 origini catastali minori.
+Spesso mi viene chiesto dove rintracciare le coordinate geografiche del punto di emanazione di una determinata origine catastale. Il problema non sussiste per le 31 grandi origini catastali che troviamo pubblicate su molti testi e facilmente rintracciabili in rete, diverso invece il discorso quando dobbiamo individuare una delle 818 origini catastali locali minori.
 
 [[questo link](https://www.dropbox.com/s/qfbqn5os9hwrryy/1948-PAROLI-ORIGINI.pdf?dl=0) contiene l’elenco delle origini delle coordinate catastali pubblicate nel testo “TRIANGOLAZIONI TOPOGRAFICHE E DEL CATASTO” del Dott. Ing. Alfredo Paroli, Editore Ulrico Hoepli Milano, 1948]
 
-Personalmente procedo alla “stima” delle coordinate geografiche da utilizzare in QGIS per la definizione del sistema di riferimento (SR), per far questo per prima cosa reperisco le coordinate Cassini-Soldner di un trigonometrico catastale (meglio se derivato da un punto IGM) e attraverso le sue coordinate geografiche calcolo le coordinate geografiche del punto di origine catastale.
+Personalmente procedo alla "stima" delle coordinate geografiche da utilizzare in QGIS per la definizione del sistema di riferimento (SR) e per far questo scelgo un punto omologo. 
 
-Il procedimento di “stima” ha una sua solida base teorica, rintracciabile nel capitolo 4 “Formulas for Coordinate Operations other than Map Projections”, pagine da 95 a 114, del volume ["Geomatics Guidance Note number 7, part 2 – September 2019"](https://www.dropbox.com/s/gey23gsteqldado/373-07-02.pdf?dl=0). 
+Del punto scelto, attraverso la cartografia catastale, ricavo le coordinate locali espresse nel sistema Cassini-Soldner (il punto omologo può essere anche un trigonometrico catastale - meglio se derivato da un punto IGM) e successivamente, indivuadate anche le coordinate geografiche del punto omologo, stimo le coordinate geografiche del punto di origine catastale.
 
-Il procedimento si divide in due macro fasi: la prima trasforma le coordinate geografiche WGS84 del punto trigonometrico in coordinate geocentriche (lo stesso formato con il quale in PreGeo definiamo con riga 1 la baseline); la seconda, attraverso opportuno calcolo matriciale, trasforma in coordinate geocentriche le coordinate Cassini-Soldner (topocentriche rispetto alla baseline) del trigonometrico catastale. La seconda fase si conclude trasformando le coordinate geocentriche dell’origine stimata in coordinate geografiche.
+Il procedimento di “stima” ha una sua base teorica, rintracciabile nel capitolo 4 “Formulas for Coordinate Operations other than Map Projections”, pagine da 95 a 114, del volume ["Geomatics Guidance Note number 7, part 2 – September 2019"](https://www.dropbox.com/s/gey23gsteqldado/373-07-02.pdf?dl=0). 
+
+Il procedimento si divide in due macro fasi: la prima trasforma le coordinate geografiche WGS84 del punto omologo in coordinate geocentriche (lo stesso formato con il quale in PreGeo definiamo con riga 1 la baseline); la seconda fase, attraverso opportuno calcolo matriciale, trasforma in coordinate geocentriche le coordinate Cassini-Soldner del punto omologo (queste sono topocentriche rispetto alla baseline e pertanto vanno trasformate in geocentriche). 
+
+La seconda fase si conclude trasformando le coordinate geocentriche dell'origine stimata in coordinate geografiche WGS84.
 
 Ho riportato il procedimento sopra esposto all'interno di un foglio di calcolo liberamente scaricabile a [questo link](https://docs.google.com/spreadsheets/d/1SzEL0iKDcnGQiLYKqsqSyd_UCS58icJCpVZmGf79Y0k/edit#gid=2083249295). Per qualsiasi commento o suggerimento contattatemi via [mail](mailto:marco.lombardi.rm@gmail.com).
 
