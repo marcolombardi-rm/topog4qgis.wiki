@@ -13,7 +13,7 @@ Il suo utilizzo e' da considerarsi a scopo puramente didattico e quindi non sost
 3. Installazione del plugin
 4. Breve guida all'utilizzo
 5. Definire correttamente il sistema di riferimento catastale
-6. Stima delle origini catastali locali
+6. Stima delle origini locali
 7. Strumenti per lo studio preliminare dei Punti Fiduciali oggetto di rilievo
 8. Indicazioni utili al download delle monografie 
 9. Ringraziamenti e contatti
@@ -111,9 +111,9 @@ Da questo momento possiamo riproiettare i layer creati dal plugin **topog4qgis**
 
 [![screen-richiamo-sr2.jpg](https://i.postimg.cc/TYhP9qGf/screen-richiamo-sr2.jpg)](https://postimg.cc/HVDHWMVh)
 
-# 6. Stima delle origini catastali locali
+# 6. Stima delle origini locali
 
-Spesso mi viene chiesto dove rintracciare le coordinate geografiche del punto di emanazione di una determinata origine catastale. Il problema non sussiste per le 31 grandi origini catastali che troviamo pubblicate su molti testi e facilmente rintracciabili in rete, diverso invece il discorso quando dobbiamo individuare una delle 818 origini catastali locali minori.
+Spesso mi viene chiesto dove rintracciare le coordinate geografiche del punto di emanazione di una determinata origine locale catastale. Il problema non sussiste per le 31 grandi origini catastali che troviamo pubblicate su molti testi e facilmente rintracciabili in rete, diverso invece il discorso quando dobbiamo individuare una delle 818 origini catastali locali minori.
 
 [[questo link](https://www.dropbox.com/s/qfbqn5os9hwrryy/1948-PAROLI-ORIGINI.pdf?dl=0) contiene l’elenco delle origini delle coordinate catastali pubblicate nel testo “TRIANGOLAZIONI TOPOGRAFICHE E DEL CATASTO” del Dott. Ing. Alfredo Paroli, Editore Ulrico Hoepli Milano, 1948]
 
