@@ -125,7 +125,7 @@ Il procedimento di “stima” ha una sua base teorica, rintracciabile nel capit
 
 Il procedimento si divide in due macro fasi: la prima trasforma le coordinate geografiche WGS84 del punto omologo in coordinate geocentriche (lo stesso formato con il quale in PreGeo definiamo con riga 1 la baseline); la seconda fase, attraverso opportuno calcolo matriciale, trasforma in coordinate geocentriche le coordinate Cassini-Soldner del punto omologo (queste sono topocentriche rispetto alla baseline e pertanto vanno trasformate in geocentriche). 
 
-La seconda fase si conclude trasformando le coordinate geocentriche dell'origine stimata in coordinate geografiche WGS84.
+La seconda fase si conclude trasformando le coordinate geocentriche dell’origine in coordinate geografiche WGS84.
 
 Ho riportato il procedimento sopra esposto all'interno di un foglio di calcolo liberamente scaricabile a [questo link](https://docs.google.com/spreadsheets/d/1SzEL0iKDcnGQiLYKqsqSyd_UCS58icJCpVZmGf79Y0k/edit#gid=2083249295). Per qualsiasi commento o suggerimento contattatemi via [mail](mailto:marco.lombardi.rm@gmail.com).
 
